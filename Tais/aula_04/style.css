@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(205, 210, 210);
+
+}
+
+header{
+    background-color: rgb(102, 0, 255);
+    color: aliceblue;
+    padding: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+head h1{
+    margin-bottom: 15px;
+
+}
+
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style-type: none;
+
+}
+nav a{
+    color: rgb(234, 47, 47);
+    text-decoration: none;
+    transition: 2s;
+}
+
+nav a:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+main{
+    max-width:80% ;
+    margin: 40px auto;
+    background-color: rgba(239, 235, 239, 0.392);
+    padding: 35px;
+    border-radius: 13px;
+
+}
+
+section{
+    margin-bottom: 50px;
+
+}
+
+
+section h2{
+    color: black;
+    margin-bottom: 18px;
+    padding-left: 10px;
+border-left: 6px solid blueviolet;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+    gap: 6;
+}
+
+form input,
+form textarea,
+form select{
+padding: 10px 13px;
+border: 1px solid turquoise;
+border-radius: 6px;
+font-size: 1rem;
+
+}
+
+form inpu:focus,
+form textarea:focus,
+form select:focus{
+    border-color: aquamarine;
+    outline: none;
+}
+

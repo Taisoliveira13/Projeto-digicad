@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Frijole&display=swap');
+
+/*:root{
+    --cor1: #645417;
+    --cor2: #BBD8B3;
+    --cor3: #f3b61f;
+    --cor4: #235789;
+    --cor5: #0B2027;*/
+
+*{
+
+  margin:0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+
+/*Header*/
+header{
+    border: 1px solid rgb(109, 26, 225);
+    padding-left: 20px 25px;
+    background-color:rgb(189, 64, 189)
+}
+
+header h1{
+text-align: center;
+margin-bottom: 16px;
+ font-family: "Frijole", system-ui;
+
+}
+
+header nav ul{
+    border: 1px solid rgb(128, 12, 223);
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    padding: 12px;
+}
+
+nav ul li a{
+    font-size: 1.3rem;
+    font-weight: bolder;
+    text-decoration: none;
+    color: rgb(75, 26, 191);
+
+}
+
+.cor-primaria{
+    color: rgb(129, 8, 243);
+}
+
+.color-secundaria{
+    color: rgb(12, 12, 13);
+}
+
+/*header nav ul li:nth-child(2){
+    background: #e422f2;*/
+   
+
+nav ul li a:hover{
+    color: rgb(18, 18, 18);
+
+}
+
+

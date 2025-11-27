@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumão</title>
+    <link rel="stylesheet" href="./style.css">
+    <!--segua o CTRL e click no link que vai direto para pasta-->
+</head>
+<body>
+    <!--Introdução-->
+    <header>
+        <h1>Projeto</h1>
+
+        <!--SEO-->
+        <nav>
+<ul>
+    <li>
+        <a href="#form">Formulário</a>
+    </li>
+    <li>
+        <a href="#tabela">Tabela</a>
+    </li>
+</ul>
+        </nav>
+    </header>
+
+    <!--Principal-->
+    <main>
+        <!--Seção pro Formulário-->
+        <section id="Form">
+            <form>
+        <!--Container-->
+        <div class="Campo">
+               <label for="Nome">Nome: </label>
+                <input type="text" name="nome"  id="nome" placeholder=" Digite seu Nome">
+        </div>
+
+        <div class="campo">
+            <label for="Email"> E-mail: </label>
+            <input type="E-mail" name="email" id="" placeholder="Digite Seu E-mail">
+        </div>
+
+        <div class="campo">
+       <label for="Senha"> Senha:</label>
+       <input type="password" name="Senha" id="Senha" placeholder="Digite sua Senha">
+
+        </div>
+
+        <div class="campo">
+        <label for="">Cidade:</label>
+        <input type="text" name="Cidade" id="Cidade" placeholder="Digite sua Cidade">
+        </div>
+
+        <div class="campo">
+       <label for="Mensagem">Mensagem</label>
+       <textarea name="Mensagem" id="Mensagem" rows="6" cols="27"></textarea>
+
+        </div>
+
+        <div class="campo">
+<label for="Curso"> Curso:</label>
+<select name="Curso" id="Curso">
+    <option value="">----</option>
+    <OPtion value="iFE">Introdução ao Front End</OPtion>
+    <OPtion value="FEA">Front End Avançado</OPtion>
+    <OPtion value="Python"> Python</OPtion>
+    <OPtion value="Python Avançado">Python Avançado</OPtion>
+</select>
+        </div>
+
+        <fieldset>
+<legend>Escolha seu Turno</legend>
+<label for="Manhã">
+    <input type="radio" name="turno" id="" value="Manhã">
+    Manhã
+</label>
+
+<label for=Tarde">
+    <input type="radio" name="turno" id="" value="Tarde">
+    Tarde 
+</label>
+
+<label for="Noite">
+    <input type="radio" name="turno" id="" value="Noite">
+    Noite
+</label>
+
+        </fieldset>
+
+        <fieldset>
+<legend> Linguagens Desconhecida: </legend>
+<label for="mtml">
+    <input type="checkbox" name="Linguagens" id="Css" value="Html">
+</label>HTML
+
+<label for="mtml">
+    <input type="checkbox" name="Linguagens" id="Javascript" value="Javascript"> Javascript
+</label>
+
+<label for="mtml">
+    <input type="checkbox" name="Linguagens" id="" value="Python">Python
+</label>
+
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+               
+            </form>
+        </section>
+
+        <!--Seção para Tabela-->
+        <section id="Tabela">
+      <h2>Tabela</h2>
+   <table>
+<!--Cabeçalho-->
+  <thead>
+    <!--Linha-->
+<tr>
+<!--Célula de Cabeçalho-->
+<th>Nome</th>
+<th>E-mail</th>
+<th>Curso</th>
+<th>Turno</th>
+
+</tr>
+
+   </thead>
+<!--Corpo-->
+   <tbody>
+<tr>
+    <!--Célula de Dados-->
+    <Td>Tais</Td>
+    <td>Tais_1801@gmail.com</td>
+    <td>Introdução ao Front End</td>
+    <td>Noite</td>
+
+</tr>
+<tr>
+     <Td>Ana</Td>
+    <td>Anabia@gmail.com</td>
+    <td>Python</td>
+    <td>Manhã</td>
+</tr>
+<tr>
+     <Td>Rodrigo</Td>
+    <td>Rodrigo123@gmail.com</td>
+    <td>Javascript</td>
+    <td>Tarde</td>
+</tr>
+    </tbody>
+</table>
+        </section>
+    </main>
+
+    <!--Rodapé-->
+    <footer>
+        <p>&reg;Todos os Direitos Reservados</p>
+        <p>&copy;Tais-2025</p>
+    </footer>
+
+</body>
+</html>

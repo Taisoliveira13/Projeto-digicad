@@ -1,0 +1,117 @@
+/*Reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/*heard*/
+header, footer{
+    text-align: center;
+    border: 1px solid rgb(12, 14, 14);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(183, 148, 216);
+
+}
+
+
+header h1{
+   
+    font-family: "Just Me Again Down Here";
+
+}
+
+main{
+    margin: 10px auto;
+    width: 80%;
+    padding: 10px;
+    display: flex;
+    flex: 1;
+}
+
+main form{
+margin: auto;
+    border: 1px solid rgb(255, 0, 238);
+    box-shadow: 8px 8px 8px;
+    padding: 100px;
+    background-color: rgb(245, 236, 236);
+
+}
+
+.campo{
+text-align: center;
+gap: 30px;
+
+}
+
+label{
+    margin-bottom: 5px;
+
+}
+
+input{
+    border: 2px solid pink;
+
+}
+
+.btn{
+    display: block;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.btn-primaria{
+    background-color: rgb(85, 212, 212);
+    color: bisque;
+
+}
+
+.btn:hover{
+background-color: brown;
+}
+
+
+main form div label{
+    border: 1px solid purple;
+    
+}
+
+
+
+input{
+ padding: 10px;
+ border: 3px solid goldenrod;
+ border-radius: 8px;
+ font-size: 18px
+}
+
+input:focus{
+    outline: none;
+    border-color: brown;
+}
+
+form a{
+    font-size: larger;
+    color: blueviolet;
+    text-decoration: none;
+
+    transition: 0.3;
+
+}
+
+form a:hover{
+    text-decoration: underline;
+    color: aquamarine;
+}

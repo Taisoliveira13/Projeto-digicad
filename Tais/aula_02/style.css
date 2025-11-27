@@ -1,0 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=MonteCarlo&family=Rubik+80s+Fade&display=swap');
+
+
+
+/* @font-face {
+    font-family:"Minha fonte";
+    src:url("fonts/minha-fonte.ttf");
+    font-weight: normal;
+    font-style: normal;
+
+}
+     */
+
+/*inicio */
+
+ p {
+     font-family:"MonteCarlo", cursive;
+     font-size: 26px;
+     color: rgb(0, 0, 0);
+ }
+
+ .cor-verde{
+    color: rgb(58, 43, 226);
+ }
+
+ .cor-amarela{
+    color:yellow
+ }
+ h2 {
+     font-size: 38px;
+     color: brown;
+ }
+
+ h1 {
+     color: black;
+     font-size: 80px;
+     text-align: center;
+     font-family:"MonteCarlo", cursive;;
+ }
+
+ h3{
+font-family: "MonteCarlo", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+ }
